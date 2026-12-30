@@ -1,0 +1,922 @@
+{
+  "about": "iPhone offers used in this demo, as noted on 25 Dec 2026. They may be out of date. Only iPhone offers are here.",
+  "rules": [
+    "end is empty because the shop hasn't given the last date. Show: Ask the shop for the last date. Don't invent one.",
+    "processingFee and bankFee are empty. Show: a fee may apply, ask the shop.",
+    "Prices are Apple India's public prices for the smallest storage, seen in December 2026, not the shop's. If shopPrice is filled, use it and work out the EMI again.",
+    "The lender or bank decides on every loan. Never promise approval.",
+    "If a date in end has passed, hide the offer."
+  ],
+  "phones": [
+    {
+      "model": "iPhone 17",
+      "storage": "256 GB",
+      "applePrice": 99900,
+      "shopPrice": null
+    },
+    {
+      "model": "iPhone 17e",
+      "storage": "256 GB",
+      "applePrice": 79900,
+      "shopPrice": null
+    },
+    {
+      "model": "iPhone 16",
+      "storage": "128 GB",
+      "applePrice": 89900,
+      "shopPrice": null
+    },
+    {
+      "model": "iPhone 15",
+      "storage": "128 GB",
+      "applePrice": null,
+      "shopPrice": null
+    },
+    {
+      "model": "iPhone Air",
+      "storage": "256 GB",
+      "applePrice": 149900,
+      "shopPrice": null
+    },
+    {
+      "model": "iPhone 18 Pro",
+      "storage": "256 GB",
+      "applePrice": 164900,
+      "shopPrice": null
+    },
+    {
+      "model": "iPhone 18 Pro Max",
+      "storage": "256 GB",
+      "applePrice": 179900,
+      "shopPrice": null
+    },
+    {
+      "model": "iPhone Duo",
+      "storage": "256 GB",
+      "applePrice": 299900,
+      "shopPrice": null
+    }
+  ],
+  "offers": [
+    {
+      "id": "bajaj-0-0-9",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 0,
+      "yearlyInterestPercent": 0,
+      "months": 9,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone 16",
+        "iPhone 15",
+        "iPhone Air",
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-0-0-12",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 0,
+      "yearlyInterestPercent": 0,
+      "months": 12,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone 16",
+        "iPhone 15",
+        "iPhone Air"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-20-0-12",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 20,
+      "yearlyInterestPercent": 0,
+      "months": 12,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone 16",
+        "iPhone 15",
+        "iPhone Air",
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-33-0-12",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 33,
+      "yearlyInterestPercent": 0,
+      "months": 12,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone 16",
+        "iPhone 15",
+        "iPhone Air",
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-33-0-16",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 33,
+      "yearlyInterestPercent": 0,
+      "months": 16,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone 16",
+        "iPhone 15",
+        "iPhone Air"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-0-0-18",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 0,
+      "yearlyInterestPercent": 0,
+      "months": 18,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone 16",
+        "iPhone 15"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-0-0-24",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 0,
+      "yearlyInterestPercent": 0,
+      "months": 24,
+      "phones": [
+        "iPhone 17"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-4-0-23",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 4,
+      "yearlyInterestPercent": 0,
+      "months": 23,
+      "phones": [
+        "iPhone 17"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-8-0-22",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 8,
+      "yearlyInterestPercent": 0,
+      "months": 22,
+      "phones": [
+        "iPhone 17"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-13-0-21",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 13,
+      "yearlyInterestPercent": 0,
+      "months": 21,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone 16",
+        "iPhone 15"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "bajaj-17-0-20",
+      "type": "bajaj",
+      "label": "Bajaj zero interest EMI",
+      "downPaymentPercent": 17,
+      "yearlyInterestPercent": 0,
+      "months": 20,
+      "phones": [
+        "iPhone 17"
+      ],
+      "processingFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "card-emi-5000",
+      "type": "credit_card",
+      "label": "No cost card EMI, 6 months",
+      "cards": [
+        "Axis Bank",
+        "ICICI Bank",
+        "SBI Card"
+      ],
+      "months": 6,
+      "phones": [
+        "iPhone 17",
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max",
+        "iPhone Duo"
+      ],
+      "cashbackOnEmi": 5000,
+      "cashbackOnFullCardPayment": 4000,
+      "minimumPercentOnCard": 60,
+      "bankFee": null,
+      "note": "The bank adds its own fee, and GST on the interest. Longer card EMIs carry some interest.",
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "card-emi-4000",
+      "type": "credit_card",
+      "label": "No cost card EMI, 6 months",
+      "cards": [
+        "Axis Bank",
+        "ICICI Bank",
+        "SBI Card"
+      ],
+      "months": 6,
+      "phones": [
+        "iPhone Air"
+      ],
+      "cashbackOnEmi": 4000,
+      "cashbackOnFullCardPayment": 3000,
+      "minimumPercentOnCard": 60,
+      "bankFee": null,
+      "note": "The bank adds its own fee, and GST on the interest. Longer card EMIs carry some interest.",
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "card-emi-3000",
+      "type": "credit_card",
+      "label": "No cost card EMI, 6 months",
+      "cards": [
+        "Axis Bank",
+        "ICICI Bank",
+        "SBI Card"
+      ],
+      "months": 6,
+      "phones": [
+        "iPhone 17e",
+        "iPhone 16"
+      ],
+      "cashbackOnEmi": 3000,
+      "cashbackOnFullCardPayment": 2000,
+      "minimumPercentOnCard": 60,
+      "bankFee": null,
+      "note": "The bank adds its own fee, and GST on the interest. Longer card EMIs carry some interest.",
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "card-emi-2000",
+      "type": "credit_card",
+      "label": "No cost card EMI, 6 months",
+      "cards": [
+        "Axis Bank",
+        "ICICI Bank",
+        "SBI Card"
+      ],
+      "months": 6,
+      "phones": [
+        "iPhone 15"
+      ],
+      "cashbackOnEmi": 2000,
+      "cashbackOnFullCardPayment": 1000,
+      "minimumPercentOnCard": 60,
+      "bankFee": null,
+      "note": "The bank adds its own fee, and GST on the interest. Longer card EMIs carry some interest.",
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "iphone-for-life",
+      "type": "credit_card",
+      "label": "iPhone for Life",
+      "cards": [
+        "ICICI Bank"
+      ],
+      "months": 24,
+      "payAtEndPercent": 25,
+      "phones": [
+        "iPhone 17",
+        "iPhone 17e",
+        "iPhone Air",
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max",
+        "iPhone Duo"
+      ],
+      "bankFee": null,
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    },
+    {
+      "id": "exchange-bonus",
+      "type": "exchange",
+      "label": "Extra money for an old phone",
+      "tiers": [
+        {
+          "phones": [
+            "iPhone 17e",
+            "iPhone 16",
+            "iPhone 15"
+          ],
+          "steps": [
+            {
+              "oldPhoneWorthAtLeast": 3000,
+              "bonus": 3000
+            },
+            {
+              "oldPhoneWorthAtLeast": 15000,
+              "bonus": 5000
+            }
+          ]
+        },
+        {
+          "phones": [
+            "iPhone 17",
+            "iPhone Air"
+          ],
+          "steps": [
+            {
+              "oldPhoneWorthAtLeast": 3000,
+              "bonus": 3000
+            },
+            {
+              "oldPhoneWorthAtLeast": 15000,
+              "bonus": 5000
+            },
+            {
+              "oldPhoneWorthAtLeast": 25000,
+              "bonus": 8000
+            }
+          ]
+        },
+        {
+          "phones": [
+            "iPhone 18 Pro",
+            "iPhone 18 Pro Max",
+            "iPhone Duo"
+          ],
+          "steps": [
+            {
+              "oldPhoneWorthAtLeast": 3000,
+              "bonus": 3000
+            },
+            {
+              "oldPhoneWorthAtLeast": 15000,
+              "bonus": 5000
+            },
+            {
+              "oldPhoneWorthAtLeast": 25000,
+              "bonus": 10000
+            }
+          ]
+        }
+      ],
+      "okToTell": true,
+      "where": "this_shop",
+      "start": "2026-12-20",
+      "end": null
+    }
+  ],
+  "workedExamples": [
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-0-0-9",
+      "downPayment": 0,
+      "loan": 99900,
+      "months": 9,
+      "monthly": 11100,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "bajaj-0-0-9",
+      "downPayment": 0,
+      "loan": 79900,
+      "months": 9,
+      "monthly": 8878,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "bajaj-0-0-9",
+      "downPayment": 0,
+      "loan": 89900,
+      "months": 9,
+      "monthly": 9989,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone Air",
+      "offer": "bajaj-0-0-9",
+      "downPayment": 0,
+      "loan": 149900,
+      "months": 9,
+      "monthly": 16656,
+      "total": 149900
+    },
+    {
+      "phone": "iPhone 18 Pro",
+      "offer": "bajaj-0-0-9",
+      "downPayment": 0,
+      "loan": 164900,
+      "months": 9,
+      "monthly": 18322,
+      "total": 164900
+    },
+    {
+      "phone": "iPhone 18 Pro Max",
+      "offer": "bajaj-0-0-9",
+      "downPayment": 0,
+      "loan": 179900,
+      "months": 9,
+      "monthly": 19989,
+      "total": 179900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-0-0-12",
+      "downPayment": 0,
+      "loan": 99900,
+      "months": 12,
+      "monthly": 8325,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "bajaj-0-0-12",
+      "downPayment": 0,
+      "loan": 79900,
+      "months": 12,
+      "monthly": 6658,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "bajaj-0-0-12",
+      "downPayment": 0,
+      "loan": 89900,
+      "months": 12,
+      "monthly": 7492,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone Air",
+      "offer": "bajaj-0-0-12",
+      "downPayment": 0,
+      "loan": 149900,
+      "months": 12,
+      "monthly": 12492,
+      "total": 149900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-20-0-12",
+      "downPayment": 19980,
+      "loan": 79920,
+      "months": 12,
+      "monthly": 6660,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "bajaj-20-0-12",
+      "downPayment": 15980,
+      "loan": 63920,
+      "months": 12,
+      "monthly": 5327,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "bajaj-20-0-12",
+      "downPayment": 17980,
+      "loan": 71920,
+      "months": 12,
+      "monthly": 5993,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone Air",
+      "offer": "bajaj-20-0-12",
+      "downPayment": 29980,
+      "loan": 119920,
+      "months": 12,
+      "monthly": 9993,
+      "total": 149900
+    },
+    {
+      "phone": "iPhone 18 Pro",
+      "offer": "bajaj-20-0-12",
+      "downPayment": 32980,
+      "loan": 131920,
+      "months": 12,
+      "monthly": 10993,
+      "total": 164900
+    },
+    {
+      "phone": "iPhone 18 Pro Max",
+      "offer": "bajaj-20-0-12",
+      "downPayment": 35980,
+      "loan": 143920,
+      "months": 12,
+      "monthly": 11993,
+      "total": 179900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-33-0-12",
+      "downPayment": 32967,
+      "loan": 66933,
+      "months": 12,
+      "monthly": 5578,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "bajaj-33-0-12",
+      "downPayment": 26367,
+      "loan": 53533,
+      "months": 12,
+      "monthly": 4461,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "bajaj-33-0-12",
+      "downPayment": 29667,
+      "loan": 60233,
+      "months": 12,
+      "monthly": 5019,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone Air",
+      "offer": "bajaj-33-0-12",
+      "downPayment": 49467,
+      "loan": 100433,
+      "months": 12,
+      "monthly": 8369,
+      "total": 149900
+    },
+    {
+      "phone": "iPhone 18 Pro",
+      "offer": "bajaj-33-0-12",
+      "downPayment": 54417,
+      "loan": 110483,
+      "months": 12,
+      "monthly": 9207,
+      "total": 164900
+    },
+    {
+      "phone": "iPhone 18 Pro Max",
+      "offer": "bajaj-33-0-12",
+      "downPayment": 59367,
+      "loan": 120533,
+      "months": 12,
+      "monthly": 10044,
+      "total": 179900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-33-0-16",
+      "downPayment": 32967,
+      "loan": 66933,
+      "months": 16,
+      "monthly": 4183,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "bajaj-33-0-16",
+      "downPayment": 26367,
+      "loan": 53533,
+      "months": 16,
+      "monthly": 3346,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "bajaj-33-0-16",
+      "downPayment": 29667,
+      "loan": 60233,
+      "months": 16,
+      "monthly": 3765,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone Air",
+      "offer": "bajaj-33-0-16",
+      "downPayment": 49467,
+      "loan": 100433,
+      "months": 16,
+      "monthly": 6277,
+      "total": 149900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-0-0-18",
+      "downPayment": 0,
+      "loan": 99900,
+      "months": 18,
+      "monthly": 5550,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "bajaj-0-0-18",
+      "downPayment": 0,
+      "loan": 79900,
+      "months": 18,
+      "monthly": 4439,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "bajaj-0-0-18",
+      "downPayment": 0,
+      "loan": 89900,
+      "months": 18,
+      "monthly": 4994,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-0-0-24",
+      "downPayment": 0,
+      "loan": 99900,
+      "months": 24,
+      "monthly": 4163,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-4-0-23",
+      "downPayment": 3996,
+      "loan": 95904,
+      "months": 23,
+      "monthly": 4170,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-8-0-22",
+      "downPayment": 7992,
+      "loan": 91908,
+      "months": 22,
+      "monthly": 4178,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-13-0-21",
+      "downPayment": 12987,
+      "loan": 86913,
+      "months": 21,
+      "monthly": 4139,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "bajaj-13-0-21",
+      "downPayment": 10387,
+      "loan": 69513,
+      "months": 21,
+      "monthly": 3310,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "bajaj-13-0-21",
+      "downPayment": 11687,
+      "loan": 78213,
+      "months": 21,
+      "monthly": 3724,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "bajaj-17-0-20",
+      "downPayment": 16983,
+      "loan": 82917,
+      "months": 20,
+      "monthly": 4146,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "card-emi-5000",
+      "downPayment": 0,
+      "loan": 99900,
+      "months": 6,
+      "monthly": 16650,
+      "cashback": 5000,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 18 Pro",
+      "offer": "card-emi-5000",
+      "downPayment": 0,
+      "loan": 164900,
+      "months": 6,
+      "monthly": 27483,
+      "cashback": 5000,
+      "total": 164900
+    },
+    {
+      "phone": "iPhone 18 Pro Max",
+      "offer": "card-emi-5000",
+      "downPayment": 0,
+      "loan": 179900,
+      "months": 6,
+      "monthly": 29983,
+      "cashback": 5000,
+      "total": 179900
+    },
+    {
+      "phone": "iPhone Duo",
+      "offer": "card-emi-5000",
+      "downPayment": 0,
+      "loan": 299900,
+      "months": 6,
+      "monthly": 49983,
+      "cashback": 5000,
+      "total": 299900
+    },
+    {
+      "phone": "iPhone Air",
+      "offer": "card-emi-4000",
+      "downPayment": 0,
+      "loan": 149900,
+      "months": 6,
+      "monthly": 24983,
+      "cashback": 4000,
+      "total": 149900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "card-emi-3000",
+      "downPayment": 0,
+      "loan": 79900,
+      "months": 6,
+      "monthly": 13317,
+      "cashback": 3000,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone 16",
+      "offer": "card-emi-3000",
+      "downPayment": 0,
+      "loan": 89900,
+      "months": 6,
+      "monthly": 14983,
+      "cashback": 3000,
+      "total": 89900
+    },
+    {
+      "phone": "iPhone 17",
+      "offer": "iphone-for-life",
+      "downPayment": 0,
+      "months": 24,
+      "monthly": 3122,
+      "payAtEnd": 24975,
+      "total": 99900
+    },
+    {
+      "phone": "iPhone 17e",
+      "offer": "iphone-for-life",
+      "downPayment": 0,
+      "months": 24,
+      "monthly": 2497,
+      "payAtEnd": 19975,
+      "total": 79900
+    },
+    {
+      "phone": "iPhone Air",
+      "offer": "iphone-for-life",
+      "downPayment": 0,
+      "months": 24,
+      "monthly": 4684,
+      "payAtEnd": 37475,
+      "total": 149900
+    },
+    {
+      "phone": "iPhone 18 Pro",
+      "offer": "iphone-for-life",
+      "downPayment": 0,
+      "months": 24,
+      "monthly": 5153,
+      "payAtEnd": 41225,
+      "total": 164900
+    },
+    {
+      "phone": "iPhone 18 Pro Max",
+      "offer": "iphone-for-life",
+      "downPayment": 0,
+      "months": 24,
+      "monthly": 5622,
+      "payAtEnd": 44975,
+      "total": 179900
+    },
+    {
+      "phone": "iPhone Duo",
+      "offer": "iphone-for-life",
+      "downPayment": 0,
+      "months": 24,
+      "monthly": 9372,
+      "payAtEnd": 74975,
+      "total": 299900
+    }
+  ],
+  "stillToConfirm": [
+    "Last date of each offer",
+    "Bajaj processing fee",
+    "iPhone 18 Pro, 18 Pro Max and Duo card cashback: the shop's list says 5000, ICICI Bank's page said 7000",
+    "iPhone 15 price"
+  ],
+  "notCleared": [
+    "Apple Watch",
+    "iPad",
+    "Mac",
+    "AirPods and other audio",
+    "Accessories",
+    "AppleCare"
+  ]
+}

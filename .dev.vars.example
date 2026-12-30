@@ -1,0 +1,5 @@
+# Names only. Real values go in .dev.vars, which git ignores.
+# Mixed into the staff PINs. "npm run db" makes it by itself.
+STAFF_KEY=
+# The assistant's key, from https://openrouter.ai/settings/keys. Without it the assistant asks customers to call the shop.
+OPENROUTER_API_KEY=

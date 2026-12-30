@@ -1,0 +1,1550 @@
+{
+  "about": "Samsung Galaxy S22 to S26 flagships. Prices read on 25 Dec 2026 from Samsung India, Flipkart and Reliance Digital. None of them is the shop's price.",
+  "rules": [
+    "Which price to show: shopPrice if the shop has filled it. If not, displayPrice with displayPriceLabel under it, and the words: Ask the shop for its price. If both are empty, show only: Ask the shop.",
+    "displayPrice is Samsung India's own price where there is one, and otherwise the seller's. Never mix the two or call a seller's price the shop's.",
+    "When shopPrice is filled, work out the EMI again from shopPrice.",
+    "estimateZeroInterest is price divided by months. estimateCreditCard uses 14.0% a year, worked out from one bank example on Samsung's page. Both are estimates, not offers from a lender.",
+    "bajajListings is what Bajaj's own site shows. It does not prove the same EMI works at this shop.",
+    "Every offer starts with okToTell false. Turn one on only after the shop owner confirms it works at his shop.",
+    "Never show customers an offer whose where is samsung_online_only."
+  ],
+  "variants": [
+    {
+      "model": "Galaxy S26 Ultra",
+      "storage": "256 GB",
+      "samsungPrice": 141999,
+      "samsungMrp": 169999,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/buy/",
+      "status": "priced",
+      "sellerPrice": null,
+      "displayPrice": 141999,
+      "displayPriceLabel": "Samsung India's price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 23667,
+          "9": 15778,
+          "12": 11833,
+          "18": 7889,
+          "24": 5917
+        },
+        "twentyPercentDown": {
+          "downPayment": 28400,
+          "loan": 113599,
+          "monthly": {
+            "6": 18933,
+            "9": 12622,
+            "12": 9467,
+            "18": 6311,
+            "24": 4733
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 24642,
+        "9": 16712,
+        "12": 12750,
+        "18": 8792,
+        "24": 6818
+      }
+    },
+    {
+      "model": "Galaxy S26 Ultra",
+      "storage": "512 GB",
+      "samsungPrice": 161999,
+      "samsungMrp": 189999,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/buy/",
+      "status": "priced",
+      "sellerPrice": {
+        "price": 159999,
+        "mrp": null,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s26-ultra-5g-black-512-gb/p/itmf4799d3841c43"
+      },
+      "displayPrice": 161999,
+      "displayPriceLabel": "Samsung India's price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 27000,
+          "9": 18000,
+          "12": 13500,
+          "18": 9000,
+          "24": 6750
+        },
+        "twentyPercentDown": {
+          "downPayment": 32400,
+          "loan": 129599,
+          "monthly": {
+            "6": 21600,
+            "9": 14400,
+            "12": 10800,
+            "18": 7200,
+            "24": 5400
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 28113,
+        "9": 19066,
+        "12": 14545,
+        "18": 10030,
+        "24": 7778
+      }
+    },
+    {
+      "model": "Galaxy S26 Ultra",
+      "storage": "1 TB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/buy/",
+      "status": "listed, not available, no price shown",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null
+    },
+    {
+      "model": "Galaxy S26+",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 109999,
+        "mrp": 149999,
+        "seller": "Reliance Digital",
+        "condition": "New",
+        "stock": "Not stated",
+        "dateRead": "2026-12-25",
+        "link": "https://www.reliancedigital.in/product/samsung-galaxy-s26-plus-5g-256-gb-12-gb-ram-with-ai-phone-photo-assist-creative-studio-4900-mah-battery-super-fast-wireless-charging-black-mobile-phone-mm3coq-9959782"
+      },
+      "displayPrice": 109999,
+      "displayPriceLabel": "Reliance Digital price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 18333,
+          "9": 12222,
+          "12": 9167,
+          "18": 6111,
+          "24": 4583
+        },
+        "twentyPercentDown": {
+          "downPayment": 22000,
+          "loan": 87999,
+          "monthly": {
+            "6": 14667,
+            "9": 9778,
+            "12": 7333,
+            "18": 4889,
+            "24": 3667
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 19089,
+        "9": 12946,
+        "12": 9876,
+        "18": 6811,
+        "24": 5281
+      }
+    },
+    {
+      "model": "Galaxy S26+",
+      "storage": "512 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 139999,
+        "mrp": null,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s26-5g-iwit-black-512-gb/p/itm9c9899c6b7181"
+      },
+      "displayPrice": 139999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 23333,
+          "9": 15555,
+          "12": 11667,
+          "18": 7778,
+          "24": 5833
+        },
+        "twentyPercentDown": {
+          "downPayment": 28000,
+          "loan": 111999,
+          "monthly": {
+            "6": 18667,
+            "9": 12444,
+            "12": 9333,
+            "18": 6222,
+            "24": 4667
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 24295,
+        "9": 16477,
+        "12": 12570,
+        "18": 8668,
+        "24": 6722
+      }
+    },
+    {
+      "model": "Galaxy S26",
+      "storage": "256 GB",
+      "samsungPrice": 97999,
+      "samsungMrp": 117999,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26/buy/",
+      "status": "priced",
+      "sellerPrice": null,
+      "displayPrice": 97999,
+      "displayPriceLabel": "Samsung India's price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 16333,
+          "9": 10889,
+          "12": 8167,
+          "18": 5444,
+          "24": 4083
+        },
+        "twentyPercentDown": {
+          "downPayment": 19600,
+          "loan": 78399,
+          "monthly": {
+            "6": 13067,
+            "9": 8711,
+            "12": 6533,
+            "18": 4356,
+            "24": 3267
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 17007,
+        "9": 11534,
+        "12": 8799,
+        "18": 6068,
+        "24": 4705
+      }
+    },
+    {
+      "model": "Galaxy S26",
+      "storage": "512 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 107999,
+        "mrp": null,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s26-5g-iwit-cobalt-violet-512-gb/p/itm13cd541fb67fe"
+      },
+      "displayPrice": 107999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 18000,
+          "9": 12000,
+          "12": 9000,
+          "18": 6000,
+          "24": 4500
+        },
+        "twentyPercentDown": {
+          "downPayment": 21600,
+          "loan": 86399,
+          "monthly": {
+            "6": 14400,
+            "9": 9600,
+            "12": 7200,
+            "18": 4800,
+            "24": 3600
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 18742,
+        "9": 12711,
+        "12": 9697,
+        "18": 6687,
+        "24": 5185
+      }
+    },
+    {
+      "model": "Galaxy S26 FE",
+      "storage": "256 GB",
+      "samsungPrice": 79999,
+      "samsungMrp": 109999,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "priced",
+      "sellerPrice": {
+        "price": 79999,
+        "mrp": 109999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s26-fe-5g-graphite-256-gb/p/itm5fda03bc227aa"
+      },
+      "displayPrice": 79999,
+      "displayPriceLabel": "Samsung India's price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 13333,
+          "9": 8889,
+          "12": 6667,
+          "18": 4444,
+          "24": 3333
+        },
+        "twentyPercentDown": {
+          "downPayment": 16000,
+          "loan": 63999,
+          "monthly": {
+            "6": 10667,
+            "9": 7111,
+            "12": 5333,
+            "18": 3556,
+            "24": 2667
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 13883,
+        "9": 9415,
+        "12": 7183,
+        "18": 4953,
+        "24": 3841
+      }
+    },
+    {
+      "model": "Galaxy S25 Ultra",
+      "storage": "256 GB",
+      "samsungPrice": 129999,
+      "samsungMrp": 129999,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25-ultra/buy/",
+      "status": "priced",
+      "sellerPrice": {
+        "price": 89325,
+        "mrp": 129999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-ultra-5g-titanium-silverblue-256-gb/p/itm413a5c3f30151"
+      },
+      "displayPrice": 129999,
+      "displayPriceLabel": "Samsung India's price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 21667,
+          "9": 14444,
+          "12": 10833,
+          "18": 7222,
+          "24": 5417
+        },
+        "twentyPercentDown": {
+          "downPayment": 26000,
+          "loan": 103999,
+          "monthly": {
+            "6": 17333,
+            "9": 11555,
+            "12": 8667,
+            "18": 5778,
+            "24": 4333
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 22560,
+        "9": 15300,
+        "12": 11672,
+        "18": 8049,
+        "24": 6242
+      }
+    },
+    {
+      "model": "Galaxy S25 Ultra",
+      "storage": "512 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25-ultra/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 141999,
+        "mrp": null,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-ultra-5g-titanium-gray-512-gb/p/itm4edf9ee3c6c2d"
+      },
+      "displayPrice": 141999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 23667,
+          "9": 15778,
+          "12": 11833,
+          "18": 7889,
+          "24": 5917
+        },
+        "twentyPercentDown": {
+          "downPayment": 28400,
+          "loan": 113599,
+          "monthly": {
+            "6": 18933,
+            "9": 12622,
+            "12": 9467,
+            "18": 6311,
+            "24": 4733
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 24642,
+        "9": 16712,
+        "12": 12750,
+        "18": 8792,
+        "24": 6818
+      }
+    },
+    {
+      "model": "Galaxy S25 Ultra",
+      "storage": "1 TB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25-ultra/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null
+    },
+    {
+      "model": "Galaxy S25+",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 68499,
+        "mrp": 99999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-plus-5g-navy-256-gb/p/itm5d4bdb068f418"
+      },
+      "displayPrice": 68499,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 11417,
+          "9": 7611,
+          "12": 5708,
+          "18": 3806,
+          "24": 2854
+        },
+        "twentyPercentDown": {
+          "downPayment": 13700,
+          "loan": 54799,
+          "monthly": {
+            "6": 9133,
+            "9": 6089,
+            "12": 4567,
+            "18": 3044,
+            "24": 2283
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 11887,
+        "9": 8062,
+        "12": 6150,
+        "18": 4241,
+        "24": 3289
+      }
+    },
+    {
+      "model": "Galaxy S25+",
+      "storage": "512 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 110999,
+        "mrp": 111999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "Only 1 left",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-plus-5g-navy-512-gb/p/itm9433c4d083f7f"
+      },
+      "displayPrice": 110999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 18500,
+          "9": 12333,
+          "12": 9250,
+          "18": 6167,
+          "24": 4625
+        },
+        "twentyPercentDown": {
+          "downPayment": 22200,
+          "loan": 88799,
+          "monthly": {
+            "6": 14800,
+            "9": 9867,
+            "12": 7400,
+            "18": 4933,
+            "24": 3700
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 19263,
+        "9": 13064,
+        "12": 9966,
+        "18": 6873,
+        "24": 5329
+      }
+    },
+    {
+      "model": "Galaxy S25",
+      "storage": "128 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 57999,
+        "mrp": 104999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-navy-128-gb/p/itm957543a944c80"
+      },
+      "displayPrice": 57999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 9667,
+          "9": 6444,
+          "12": 4833,
+          "18": 3222,
+          "24": 2417
+        },
+        "twentyPercentDown": {
+          "downPayment": 11600,
+          "loan": 46399,
+          "monthly": {
+            "6": 7733,
+            "9": 5155,
+            "12": 3867,
+            "18": 2578,
+            "24": 1933
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 10065,
+        "9": 6826,
+        "12": 5208,
+        "18": 3591,
+        "24": 2785
+      }
+    },
+    {
+      "model": "Galaxy S25",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 63999,
+        "mrp": 114999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-navy-256-gb/p/itm21a6fef66d537"
+      },
+      "displayPrice": 63999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 10667,
+          "9": 7111,
+          "12": 5333,
+          "18": 3556,
+          "24": 2667
+        },
+        "twentyPercentDown": {
+          "downPayment": 12800,
+          "loan": 51199,
+          "monthly": {
+            "6": 8533,
+            "9": 5689,
+            "12": 4267,
+            "18": 2844,
+            "24": 2133
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 11106,
+        "9": 7532,
+        "12": 5746,
+        "18": 3963,
+        "24": 3073
+      }
+    },
+    {
+      "model": "Galaxy S25",
+      "storage": "512 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null
+    },
+    {
+      "model": "Galaxy S25 FE",
+      "storage": "128 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 49999,
+        "mrp": 89999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-jetblack-128-gb/p/itm90e887b150eea"
+      },
+      "displayPrice": 49999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 8333,
+          "9": 5555,
+          "12": 4167,
+          "18": 2778,
+          "24": 2083
+        },
+        "twentyPercentDown": {
+          "downPayment": 10000,
+          "loan": 39999,
+          "monthly": {
+            "6": 6667,
+            "9": 4444,
+            "12": 3333,
+            "18": 2222,
+            "24": 1667
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 8677,
+        "9": 5885,
+        "12": 4489,
+        "18": 3096,
+        "24": 2401
+      }
+    },
+    {
+      "model": "Galaxy S25 FE",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": {
+        "price": 55999,
+        "mrp": 99999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s25-fe-5g-navy-256-gb/p/itm503112c94163d"
+      },
+      "displayPrice": 55999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 9333,
+          "9": 6222,
+          "12": 4667,
+          "18": 3111,
+          "24": 2333
+        },
+        "twentyPercentDown": {
+          "downPayment": 11200,
+          "loan": 44799,
+          "monthly": {
+            "6": 7467,
+            "9": 4978,
+            "12": 3733,
+            "18": 2489,
+            "24": 1867
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 9718,
+        "9": 6591,
+        "12": 5028,
+        "18": 3467,
+        "24": 2689
+      }
+    },
+    {
+      "model": "Galaxy S25 FE",
+      "storage": "512 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s25/buy/",
+      "status": "listed, no price shown",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null
+    },
+    {
+      "model": "Galaxy S24 Ultra",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 119999,
+        "mrp": 134999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s24-ultra-5g-titanium-yellow-256-gb/p/itmeda50bc408d7d"
+      },
+      "displayPrice": 119999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 20000,
+          "9": 13333,
+          "12": 10000,
+          "18": 6667,
+          "24": 5000
+        },
+        "twentyPercentDown": {
+          "downPayment": 24000,
+          "loan": 95999,
+          "monthly": {
+            "6": 16000,
+            "9": 10667,
+            "12": 8000,
+            "18": 5333,
+            "24": 4000
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 20824,
+        "9": 14123,
+        "12": 10774,
+        "18": 7430,
+        "24": 5761
+      }
+    },
+    {
+      "model": "Galaxy S24+",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 59999,
+        "mrp": 99999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "Only a few left",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s24-5g-onyx-black-256-gb/p/itm325da4a26d7bb"
+      },
+      "displayPrice": 59999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 10000,
+          "9": 6667,
+          "12": 5000,
+          "18": 3333,
+          "24": 2500
+        },
+        "twentyPercentDown": {
+          "downPayment": 12000,
+          "loan": 47999,
+          "monthly": {
+            "6": 8000,
+            "9": 5333,
+            "12": 4000,
+            "18": 2667,
+            "24": 2000
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 10412,
+        "9": 7061,
+        "12": 5387,
+        "18": 3715,
+        "24": 2881
+      }
+    },
+    {
+      "model": "Galaxy S24",
+      "storage": "128 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 49999,
+        "mrp": 74999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "Only 1 left",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s24-exynos-5g-marble-gray-128-gb/p/itme9ce56159db66"
+      },
+      "displayPrice": 49999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 8333,
+          "9": 5555,
+          "12": 4167,
+          "18": 2778,
+          "24": 2083
+        },
+        "twentyPercentDown": {
+          "downPayment": 10000,
+          "loan": 39999,
+          "monthly": {
+            "6": 6667,
+            "9": 4444,
+            "12": 3333,
+            "18": 2222,
+            "24": 1667
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 8677,
+        "9": 5885,
+        "12": 4489,
+        "18": 3096,
+        "24": 2401
+      }
+    },
+    {
+      "model": "Galaxy S24",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 55999,
+        "mrp": 79999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s24-5g-snapdragon-onyx-black-256-gb/p/itm0eb31619428e4"
+      },
+      "displayPrice": 55999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 9333,
+          "9": 6222,
+          "12": 4667,
+          "18": 3111,
+          "24": 2333
+        },
+        "twentyPercentDown": {
+          "downPayment": 11200,
+          "loan": 44799,
+          "monthly": {
+            "6": 7467,
+            "9": 4978,
+            "12": 3733,
+            "18": 2489,
+            "24": 1867
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 9718,
+        "9": 6591,
+        "12": 5028,
+        "18": 3467,
+        "24": 2689
+      }
+    },
+    {
+      "model": "Galaxy S24 FE",
+      "storage": "128 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 39999,
+        "mrp": 59999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "In stock",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s24-fe-5g-blue-128-gb/p/itme960199e26f23"
+      },
+      "displayPrice": 39999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 6667,
+          "9": 4444,
+          "12": 3333,
+          "18": 2222,
+          "24": 1667
+        },
+        "twentyPercentDown": {
+          "downPayment": 8000,
+          "loan": 31999,
+          "monthly": {
+            "6": 5333,
+            "9": 3555,
+            "12": 2667,
+            "18": 1778,
+            "24": 1333
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 6941,
+        "9": 4708,
+        "12": 3591,
+        "18": 2477,
+        "24": 1920
+      }
+    },
+    {
+      "model": "Galaxy S24 FE",
+      "storage": "256 GB",
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": {
+        "price": 45999,
+        "mrp": 65999,
+        "seller": "Flipkart (marketplace)",
+        "condition": "New, 1 year manufacturer warranty",
+        "stock": "Only a few left",
+        "dateRead": "2026-12-25",
+        "link": "https://www.flipkart.com/samsung-galaxy-s24-fe-5g-blue-256-gb/p/itme960199e26f23"
+      },
+      "displayPrice": 45999,
+      "displayPriceLabel": "Flipkart price, 25 Dec 2026",
+      "estimateZeroInterest": {
+        "nothingDown": {
+          "6": 7667,
+          "9": 5111,
+          "12": 3833,
+          "18": 2556,
+          "24": 1917
+        },
+        "twentyPercentDown": {
+          "downPayment": 9200,
+          "loan": 36799,
+          "monthly": {
+            "6": 6133,
+            "9": 4089,
+            "12": 3067,
+            "18": 2044,
+            "24": 1533
+          }
+        }
+      },
+      "estimateCreditCard": {
+        "6": 7983,
+        "9": 5414,
+        "12": 4130,
+        "18": 2848,
+        "24": 2209
+      }
+    },
+    {
+      "model": "Galaxy S23 Ultra",
+      "storage": null,
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null,
+      "note": "Flipkart had 1 new piece, 512 GB, shown at two prices, 129999 and 161999. Too unreliable to use."
+    },
+    {
+      "model": "Galaxy S23+",
+      "storage": null,
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null,
+      "note": "No new piece found."
+    },
+    {
+      "model": "Galaxy S23",
+      "storage": null,
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null,
+      "note": "New pieces on Flipkart start at 74999 for 128 GB, 1 to 3 left. That is more than a new S25."
+    },
+    {
+      "model": "Galaxy S23 FE",
+      "storage": null,
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null,
+      "note": "No new piece found."
+    },
+    {
+      "model": "Galaxy S22 Ultra",
+      "storage": null,
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null,
+      "note": "Listed on Flipkart but unavailable."
+    },
+    {
+      "model": "Galaxy S22+",
+      "storage": null,
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null,
+      "note": "Flipkart had 1 new piece, 128 GB at 101999. Too unreliable to use."
+    },
+    {
+      "model": "Galaxy S22",
+      "storage": null,
+      "samsungPrice": null,
+      "samsungMrp": null,
+      "shopPrice": null,
+      "priceSource": "Samsung India website",
+      "dateRead": "2026-12-25",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s/",
+      "status": "not in Samsung India's Galaxy S list",
+      "sellerPrice": null,
+      "displayPrice": null,
+      "displayPriceLabel": null,
+      "note": "Flipkart had 1 new piece, 128 GB at 85999. Too unreliable to use."
+    }
+  ],
+  "priceNeededFromShop": [
+    {
+      "model": "Galaxy S23",
+      "reason": "New pieces on Flipkart start at 74999 for 128 GB, 1 to 3 left. That is more than a new S25."
+    },
+    {
+      "model": "Galaxy S23 Ultra",
+      "reason": "Flipkart had 1 new piece, 512 GB, shown at two prices, 129999 and 161999. Too unreliable to use."
+    },
+    {
+      "model": "Galaxy S23+",
+      "reason": "No new piece found."
+    },
+    {
+      "model": "Galaxy S23 FE",
+      "reason": "No new piece found."
+    },
+    {
+      "model": "Galaxy S22",
+      "reason": "Flipkart had 1 new piece, 128 GB at 85999. Too unreliable to use."
+    },
+    {
+      "model": "Galaxy S22+",
+      "reason": "Flipkart had 1 new piece, 128 GB at 101999. Too unreliable to use."
+    },
+    {
+      "model": "Galaxy S22 Ultra",
+      "reason": "Listed on Flipkart but unavailable."
+    }
+  ],
+  "bajajListings": {
+    "about": "Bajaj Finserv's own website lists these phones. Its EMI is only the price divided by the months, before interest and charges. Zero down payment is for selected phones only.",
+    "rules": [
+      "Bajaj says phones can run up to 36 months. The real plan depends on the phone, the shop and the customer.",
+      "Bajaj's Insta EMI Card has a joining fee of 530 rupees including taxes. The customer must be 21 to 67 years old.",
+      "Bajaj checks the customer itself. Never collect PAN, Aadhaar or bank details on this site."
+    ],
+    "okToTell": false,
+    "dateRead": "2026-12-25",
+    "phones": [
+      {
+        "model": "Galaxy S26 Ultra",
+        "storage": "256 GB",
+        "bajajPagePrice": 145999,
+        "monthlyShown": {
+          "6": 24333,
+          "12": 12167,
+          "18": 8111,
+          "24": 6083,
+          "36": 4056
+        },
+        "pageUpdated": "20 Nov 2026",
+        "note": "",
+        "link": "https://www.bajajfinserv.in/samsung-galaxy-s26-ultra-on-emi"
+      },
+      {
+        "model": "Galaxy S26 Ultra",
+        "storage": "512 GB",
+        "bajajPagePrice": 165999,
+        "monthlyShown": {
+          "36": 4611
+        },
+        "pageUpdated": "20 Nov 2026",
+        "note": "",
+        "link": "https://www.bajajfinserv.in/samsung-galaxy-s26-ultra-on-emi"
+      },
+      {
+        "model": "Galaxy S26 Ultra",
+        "storage": "1 TB",
+        "bajajPagePrice": 189999,
+        "monthlyShown": {
+          "36": 5278
+        },
+        "pageUpdated": "20 Nov 2026",
+        "note": "Launch price",
+        "link": "https://www.bajajfinserv.in/samsung-galaxy-s26-ultra-on-emi"
+      },
+      {
+        "model": "Galaxy S26",
+        "storage": null,
+        "bajajPagePrice": 87999,
+        "monthlyShown": {
+          "24": 3667
+        },
+        "pageUpdated": "17 Oct 2026",
+        "note": "",
+        "link": "https://www.bajajfinserv.in/latest-smartphone-on-emi"
+      },
+      {
+        "model": "Galaxy S26 FE",
+        "storage": "256 GB",
+        "bajajPagePrice": 79999,
+        "monthlyShown": null,
+        "pageUpdated": null,
+        "note": "Banner says EMI from 2917 with zero down payment. Months not stated.",
+        "link": "https://www.bajajfinserv.in/samsung-galaxy-s26-fe-on-emi"
+      },
+      {
+        "model": "Galaxy S25 Ultra",
+        "storage": "256 GB",
+        "bajajPagePrice": 123599,
+        "monthlyShown": {
+          "36": 3433
+        },
+        "pageUpdated": "18 Oct 2026",
+        "note": "",
+        "link": "https://www.bajajfinserv.in/samsung-galaxy-s25-ultra-price-in-india"
+      },
+      {
+        "model": "Galaxy S25 Ultra",
+        "storage": "512 GB",
+        "bajajPagePrice": 144199,
+        "monthlyShown": {
+          "36": 4006
+        },
+        "pageUpdated": "18 Oct 2026",
+        "note": "",
+        "link": "https://www.bajajfinserv.in/samsung-galaxy-s25-ultra-price-in-india"
+      },
+      {
+        "model": "Galaxy S25 Ultra",
+        "storage": "1 TB",
+        "bajajPagePrice": 170979,
+        "monthlyShown": {
+          "36": 4749
+        },
+        "pageUpdated": "18 Oct 2026",
+        "note": "",
+        "link": "https://www.bajajfinserv.in/samsung-galaxy-s25-ultra-price-in-india"
+      },
+      {
+        "model": "Galaxy S25 FE",
+        "storage": "128 GB",
+        "bajajPagePrice": 45499,
+        "monthlyShown": null,
+        "pageUpdated": "13 Nov 2026",
+        "note": "No EMI shown",
+        "link": "https://www.bajajfinserv.in/buy-samsung-galaxy-s25-fe-on-emi"
+      },
+      {
+        "model": "Galaxy S25 FE",
+        "storage": "256 GB",
+        "bajajPagePrice": 52490,
+        "monthlyShown": null,
+        "pageUpdated": "13 Nov 2026",
+        "note": "No EMI shown",
+        "link": "https://www.bajajfinserv.in/buy-samsung-galaxy-s25-fe-on-emi"
+      },
+      {
+        "model": "Galaxy S24 FE",
+        "storage": null,
+        "bajajPagePrice": 33999,
+        "monthlyShown": null,
+        "pageUpdated": "13 Nov 2026",
+        "note": "Starting price, no EMI shown",
+        "link": "https://www.bajajfinserv.in/buy-samsung-galaxy-s25-fe-on-emi"
+      }
+    ]
+  },
+  "creditCardExample": {
+    "model": "Galaxy S26 Ultra",
+    "storage": "256 GB",
+    "price": 141999,
+    "months": 12,
+    "monthly": 12747.59,
+    "yearlyRateWorkedOut": 14.0,
+    "source": "One bank example on Samsung India's page",
+    "dateRead": "2026-12-25",
+    "link": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/buy/"
+  },
+  "offers": [
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "s26-full-card",
+      "appliesTo": [
+        "Galaxy S26",
+        "Galaxy S26 Ultra"
+      ],
+      "who": "Credit cards from leading banks, paid in full",
+      "benefit": "Instant discount",
+      "amount": {
+        "Galaxy S26": 8000,
+        "Galaxy S26 Ultra": 9000
+      },
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "where": "samsung_online_only",
+      "conditions": "One use per card each month. No corporate cards or Amazon Pay ICICI cards.",
+      "link": "https://images.samsung.com/is/content/samsung/assets/in/tnc/all-9000-s26-ultra-1to31dec.pdf"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "s26-hdfc-emi",
+      "appliesTo": [
+        "Galaxy S26",
+        "Galaxy S26 Ultra"
+      ],
+      "who": "HDFC Bank credit card EMI",
+      "benefit": "Instant discount",
+      "amount": {
+        "Galaxy S26": 4000,
+        "Galaxy S26 Ultra": 5000
+      },
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "where": "samsung_online_only",
+      "conditions": "EMI must be longer than 6 months. Same limits as the full payment offer.",
+      "link": "https://images.samsung.com/is/content/samsung/assets/in/tnc/all-9000-s26-ultra-1to31dec.pdf"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "s26-exchange",
+      "appliesTo": [
+        "Galaxy S26"
+      ],
+      "who": "Cashify, for an old phone",
+      "benefit": "Extra exchange value, up to",
+      "amount": {
+        "Galaxy S26": 8000
+      },
+      "start": "2026-12-04",
+      "end": "2027-01-03",
+      "where": "samsung_online_only",
+      "conditions": "Final value after checking the old phone. Can't be combined with other offers or finance company EMI unless stated.",
+      "link": "https://images.samsung.com/is/content/samsung/assets/in/tnc/s26_bumpedup_8k_03jan27.pdf"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "first-purchase",
+      "appliesTo": [
+        "Galaxy S26",
+        "Galaxy S26+",
+        "Galaxy S26 Ultra",
+        "Galaxy S25 Ultra"
+      ],
+      "who": "First order on Samsung.com or the Samsung Shop app",
+      "benefit": "Voucher",
+      "amount": {
+        "Galaxy S26": 4000,
+        "Galaxy S26+": 4000,
+        "Galaxy S26 Ultra": 4000,
+        "Galaxy S25 Ultra": 2000
+      },
+      "start": "2026-08-29",
+      "end": "2026-12-31",
+      "where": "samsung_online_only",
+      "conditions": "First purchase only, age 18 or over.",
+      "link": "https://images.samsung.com/is/content/samsung/assets/in/tnc/welcome-voucher-tnc-290726.pdf"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "s26-low-cost-emi",
+      "appliesTo": [
+        "Galaxy S26",
+        "Galaxy S26 Ultra"
+      ],
+      "who": "Lender not named",
+      "benefit": "Low cost EMI for up to 24 months",
+      "amount": null,
+      "start": null,
+      "end": null,
+      "where": "samsung_online_only",
+      "conditions": "Shown inside Samsung.com's Holiday Sale. The page gives savings worth 4056 rupees, but no monthly amount.",
+      "link": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/buy/"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "s26fe-nbfc-emi",
+      "appliesTo": [
+        "Galaxy S26 FE"
+      ],
+      "who": "Selected finance companies, not named",
+      "benefit": "No cost EMI for up to 30 months, plus upgrade bonus",
+      "amount": {
+        "Galaxy S26 FE": 3000
+      },
+      "start": "2026-09-14",
+      "end": null,
+      "where": "not_stated",
+      "conditions": "Launch offer. Choose only one of the S26 FE offers. Can change without notice.",
+      "link": "https://news.samsung.com/in/samsung-launches-galaxy-s26-fe-in-india-bringing-flagship-camera-galaxy-ai-and-powerful-performance"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "s26fe-bank",
+      "appliesTo": [
+        "Galaxy S26 FE"
+      ],
+      "who": "Major bank cards, not named",
+      "benefit": "Cashback, or no cost bank EMI for 12 months",
+      "amount": {
+        "Galaxy S26 FE": 7000
+      },
+      "start": "2026-09-14",
+      "end": null,
+      "where": "not_stated",
+      "conditions": "Launch offer. Choose only one of the S26 FE offers. An 18 month bank EMI is on Samsung's own online store only.",
+      "link": "https://news.samsung.com/in/samsung-launches-galaxy-s26-fe-in-india-bringing-flagship-camera-galaxy-ai-and-powerful-performance"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "s26fe-upgrade",
+      "appliesTo": [
+        "Galaxy S26 FE"
+      ],
+      "who": "Customers who give an old phone",
+      "benefit": "Upgrade bonus, up to",
+      "amount": {
+        "Galaxy S26 FE": 8000
+      },
+      "start": "2026-09-14",
+      "end": null,
+      "where": "not_stated",
+      "conditions": "Launch offer. Choose only one of the S26 FE offers.",
+      "link": "https://news.samsung.com/in/samsung-launches-galaxy-s26-fe-in-india-bringing-flagship-camera-galaxy-ai-and-powerful-performance"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "axis-card",
+      "appliesTo": [
+        "All Samsung products"
+      ],
+      "who": "Samsung Axis Bank credit card",
+      "benefit": "10% cashback, at most 2500 a month and 10000 a year",
+      "amount": null,
+      "start": null,
+      "end": null,
+      "where": "some_shops",
+      "conditions": "Samsung names multi-brand shops with Pine Labs or Benow card machines. These terms were last read on a copy of the page from 24 Oct 2026, which also carried the word Expired, so check again.",
+      "link": "https://www.samsung.com/in/samsung-card/"
+    },
+    {
+      "okToTell": false,
+      "dateRead": "2026-12-25",
+      "id": "finance-plus",
+      "appliesTo": [
+        "Galaxy phones"
+      ],
+      "who": "Samsung Finance+",
+      "benefit": "EMI for up to 24 months, interest free on some of them",
+      "amount": null,
+      "start": null,
+      "end": null,
+      "where": "samsung_online_and_samsung_stores",
+      "conditions": "Samsung's page doesn't name shops like this one. A small fee may apply.",
+      "link": "https://www.samsung.com/in/offer/finance-plus/"
+    }
+  ],
+  "leftOut": [
+    "Galaxy A, M and F series",
+    "Samsung accessories, to be added later",
+    "Fold and Flip, waiting for the shop's answer"
+  ]
+}

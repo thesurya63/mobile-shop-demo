@@ -1,0 +1,206 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/anek-latin/wght.css';
+@import '@fontsource-variable/anek-telugu/wght.css';
+
+/* The whole look. The defaults are cleared so no other colour or text size can be used. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-ink: #111111;
+  --color-quiet: #5c5c60;
+  --color-pale: #f4f4f5;
+
+  --text-*: initial;
+  --text-emi: 40px;
+  --text-emi--line-height: 1.1;
+  /* The product's name and price: on its own page, and on a card. */
+  --text-title: 32px;
+  --text-title--line-height: 1.15;
+  --text-name: 20px;
+  --text-name--line-height: 1.25;
+  --text-heading: 24px;
+  --text-heading--line-height: 1.25;
+  --text-body: 17px;
+  --text-body--line-height: 1.5;
+  --text-small: 14px;
+  --text-small--line-height: 1.45;
+
+  --font-sans: 'Anek Latin Variable', 'Anek Telugu Variable', sans-serif;
+  --radius-track: 26px;
+  --radius-card: 19px;
+
+  --ease-spring: cubic-bezier(0.3, 1.5, 0.5, 1);
+  --animate-pop: pop 260ms var(--ease-spring);
+  @keyframes pop {
+    from { transform: scale(0.3); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 92px;
+    scroll-padding-bottom: 130px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white text-ink font-sans text-body;
+  }
+  h1, h2 {
+    @apply text-heading font-semibold text-balance;
+  }
+  button, select, summary, [role='radio'], [role='checkbox'] {
+    cursor: pointer;
+  }
+  :disabled {
+    cursor: default;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+/* Glass is only for the selected card, the bottom bar and the assistant panel.
+   The box is solid white. Where blur is supported it turns clear and its <Glass> layer shows. */
+@utility glass-bar {
+  isolation: isolate;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  box-shadow: inset 0 0 0 1px #ffffff, 0 0 0 1px rgb(17 17 17 / 0.1), 0 10px 28px rgb(17 17 17 / 0.13);
+  --tint: 0.74;
+  @variant clear {
+    background-color: transparent;
+  }
+}
+@utility glass-chosen {
+  isolation: isolate;
+  background-color: #ffffff;
+  border: 2px solid #111111;
+  box-shadow: inset 0 0 0 2px #ffffff, 0 10px 22px rgb(17 17 17 / 0.16);
+  transform: translateY(-2px);
+  --tint: 0.5;
+  @variant clear {
+    background-color: transparent;
+  }
+}
+@custom-variant clear {
+  @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+    @media not (prefers-reduced-transparency: reduce) {
+      @slot;
+    }
+  }
+}
+/* From cult/ui "Distorted Glass" (MIT). */
+@utility glass-effect {
+  display: none;
+  @variant clear {
+    display: block;
+    background: repeating-radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0), rgb(255 255 255 / 0.2) 10px, rgb(255 255 255) 31px);
+    background-size: 6px 6px;
+    filter: url(#fractal-noise-glass);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+}
+/* Keeps the words easy to read over anything. */
+@utility glass-tint {
+  background-color: rgb(255 255 255 / var(--tint));
+}
+
+/* A soft grey shape behind the chosen card, so its blur can be seen. */
+@utility backdrop {
+  position: relative;
+  &:has(> [data-state='checked'], > [aria-pressed='true'])::before {
+    content: '';
+    position: absolute;
+    right: 6%;
+    bottom: -6px;
+    width: min(60%, 170px);
+    height: 80%;
+    border-radius: 999px;
+    background-color: rgb(17 17 17 / 0.2);
+    filter: blur(5px);
+  }
+  > * {
+    position: relative;
+  }
+}
+
+/* A gentle press under the finger. */
+@utility press {
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 260ms var(--ease-spring), box-shadow 200ms, border-color 200ms, background-color 200ms;
+    &:active:not(:disabled) {
+      transform: scale(0.97);
+    }
+  }
+}
+@utility pop {
+  animation: var(--animate-pop);
+}
+
+/* The banner. Only transform and opacity move. */
+@keyframes banner-grow { to { transform: scale(1.04); } }
+@keyframes banner-rise { from { opacity: 0; transform: translateY(28px); } }
+@keyframes banner-fill { from { transform: scaleX(0); } }
+@utility banner-grow {
+  animation: banner-grow 4s linear both;
+}
+@utility banner-fill {
+  animation: banner-fill 4s linear both;
+}
+@utility banner-rise {
+  > * {
+    animation: banner-rise 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    &:nth-child(2) { animation-delay: 70ms; }
+    &:nth-child(3) { animation-delay: 140ms; }
+  }
+}
+@utility banner-shade {
+  background-image: linear-gradient(to top, #111111 calc(100% - 56px), rgb(17 17 17 / 0));
+}
+
+/* A block that can be pressed lifts a little under the mouse. */
+@utility lift {
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 260ms;
+    &:hover { transform: scale(1.012); box-shadow: 0 16px 34px rgb(17 17 17 / 0.13); }
+    &:active { transform: scale(0.98); }
+  }
+}
+
+/* A product's name in huge letters behind it. The only text larger than the sizes above: the owner agreed on 26 Dec 2026. */
+@utility huge-name {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 800;
+  line-height: 0.86;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  font-size: min(148px, calc(100cqw / (var(--longest) * 0.54)));
+  padding-inline: 22px;
+  > span::before { content: attr(data-name); }
+  /* To the side, so the phone in the middle does not hide it. */
+  > span + span { align-self: flex-end; }
+  @container (width >= 1100px) {
+    flex-direction: row;
+    gap: 0.2em;
+    > span + span { align-self: auto; }
+    font-size: min(400px, calc(100cqw / (var(--all) * 0.52)));
+  }
+}
+@keyframes show-name { from { transform: translateX(calc(var(--way) * 30%)); } }
+@keyframes show-phone { from { opacity: 0; transform: translateX(calc(var(--way) * 46%)) rotate(calc(var(--way) * 7deg)); } }
+@utility show-name { animation: show-name 900ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+@utility show-phone { animation: show-phone 900ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

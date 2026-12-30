@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mobile-shop",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-12-17",
+  "send_metrics": false,
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*", "/pictures/*"] },
+  // Local only for now. The real database id goes here when the site goes online.
+  "d1_databases": [{ "binding": "DB", "database_name": "mobile-shop", "database_id": "local-only", "migrations_dir": "migrations" }],
+  "r2_buckets": [{ "binding": "PICTURES", "bucket_name": "mobile-shop-pictures" }],
+  // The assistant. The model is this one setting. The limit is in dollars for one day in India: when it is reached, customers are asked to call.
+  // The key is not here. It is only in .dev.vars and in Cloudflare secrets.
+  "vars": { "ASSISTANT_MODEL": "anthropic/claude-haiku-5.5", "ASSISTANT_DAILY_USD": "1", "ASSISTANT_URL": "https://openrouter.ai/api" },
+  // From one address, 20 quotes and 20 chat messages a minute. Cloudflare only counts, and nothing is saved.
+  "ratelimits": [
+    { "name": "QUOTE_LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } },
+    { "name": "CHAT_LIMIT", "namespace_id": "1002", "simple": { "limit": 20, "period": 60 } }
+  ],
+  // Every day at 2 at night in India, quotes older than 90 days and chats older than 30 days are deleted.
+  "triggers": { "crons": ["30 20 * * *"] }
+}
